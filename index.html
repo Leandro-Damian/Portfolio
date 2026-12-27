@@ -81,7 +81,7 @@
 
                     <div class="home-img-wrapper">
                         <img
-                         src="assets/img/foto-perfil.jpeg"
+                         src="assets/img/perfil-figaro.jpg"
                          alt="Foto de perfil de Leandro Chumbita"
                          class="home-img"
                         >
@@ -127,18 +127,18 @@
 
                     <ul class="about-data grid">
                         <li class="about-item">
-                            <h3 class="about-item-no"><count-up>46</count-up>+</h3>
-                            <p class="about-details">Equipos reparados</p>
+                            <h3 class="about-item-no"><count-up>96</count-up>+</h3>
+                            <p class="about-details">Equipos recuperados</p>
                         </li>
 
                         <li class="about-item">
-                            <h3 class="about-item-no"><count-up>19</count-up></h3>
-                            <p class="about-details">Clientes satisfechos</p>
+                            <h3 class="about-item-no"><count-up>21</count-up></h3>
+                            <p class="about-details">Proyectos terminados</p>
                         </li>
 
                         <li class="about-item">
-                            <h3 class="about-item-no"><count-up>496</count-up></h3>
-                            <p class="about-details">Tazas de café</p>
+                            <h3 class="about-item-no"><count-up>1256</count-up></h3>
+                            <p class="about-details">Termos de mate</p>
                         </li>
                     </ul>
                 </div>
@@ -303,42 +303,82 @@
 
                     <div class="resume-item grid">
                         <div class="resume-right">
+                            <i class="ri-shield-fill resume-icon"></i>
+                            <h3 class="resume-title">Departamento de Delitos Ambientales</h3>
+                            <span class="resume-duration">Nov 2017 - Abr 2025</span>
+                        </div>
+
+                        <div class="resume-left">
+                            <h3 class="resume-title">Personal operativo</h3>
+                            <p class="resume-description">Integrante del área operativa e investigativa dedicada a la protección del medio ambiente, la fauna silvestre y todo lo relacionado con la salud pública.</p>
+                        </div>
+                    </div>
+
+                    <div class="resume-item grid">
+                        <div class="resume-left">
                             <i class="ri-tools-fill resume-icon"></i>
                             <h3 class="resume-title">Museo ICATEC</h3>
                             <span class="resume-duration">May 2024 - Nov 2024</span>
                         </div>
 
-                        <div class="resume-left">
+                        <div class="resume-right">
                             <h3 class="resume-title">Asistente técnico</h3>
                             <p class="resume-description">Reparación y restauración de computadoras de los años 80' en adelante. El museo de Informática cuenta con más de 48.000 equipos informáticos (el 2° museo con más cantidad de patrimonio en el mundo).</p>
                         </div>
                     </div>
 
                     <div class="resume-item grid">
-                        <div class="resume-left">
+                        <div class="resume-right">
                             <i class="ri-code-s-slash-line resume-icon"></i>
                             <h3 class="resume-title">Proyectos individuales</h3>
                             <span class="resume-duration">Pasa tiempo</span>
                         </div>
 
-                        <div class="resume-right">
+                        <div class="resume-left">
                             <h3 class="resume-title">Frontend Developer</h3>
                             <p class="resume-description">Creación de sitios web como landing pages, portfolios, páginas corporativas, etc. Priorizando la experiencia de usuario y utilizando tecnologías como HTML, CSS & JavaScript. Además, poseo conocimientos en control de versiones con Git y GitHub.</p>
                         </div>
                     </div>
 
                     <div class="resume-item grid">
-                        <div class="resume-right">
+                        <div class="resume-left">
                             <i class="ri-graduation-cap-fill resume-icon"></i>
                             <h3 class="resume-title">Estudio terciario</h3>
                             <span class="resume-duration">Finalizado en 2022</span>
                         </div>
 
-                        <div class="resume-left">
+                        <div class="resume-right">
                             <h3 class="resume-title">Técnico Sup. en programación</h3>
                             <p class="resume-description">Sólida base en los principios, fundamentos y paradigmas de programación. Como así también de lógica y algoritmos. </p>
                         </div>
                     </div>
+                </div>
+            </section>
+
+            <!--==================== CERTIFICATIONS ====================-->
+            <section class="certifications section" id="certifications">
+                <h2 class="section-title">Certificaciones</h2>
+                <p class="certifications-subtitle">Formación continua en tecnología y ciencia.</p>
+
+                <div class="certifications-viewport" id="certifications-viewport">
+                    <div class="certifications-track" id="certifications-track">
+                        <!-- Las tarjetas se generan dinámicamente desde assets/js/main.js -->
+                    </div>
+                </div>
+
+                <div class="certifications-controls container" aria-label="Controles del carrusel de certificaciones">
+                    <button type="button" class="certifications-control" id="cert-prev" aria-label="Certificado anterior">
+                        <i class="ri-arrow-left-s-line" aria-hidden="true"></i>
+                    </button>
+
+                    <button type="button" class="certifications-control certifications-toggle" id="cert-toggle" aria-pressed="false">
+                        <i class="ri-pause-line" aria-hidden="true" id="cert-toggle-icon"></i>
+                        <span id="cert-toggle-label">Pausar</span>
+                    </button>
+
+                    <button type="button" class="certifications-control" id="cert-next" aria-label="Certificado siguiente">
+                        <i class="ri-arrow-right-s-line" aria-hidden="true"></i>
+                    </button>
                 </div>
             </section>
 
@@ -569,6 +609,52 @@
                     <p class="footer-copyright">Desarrollado por <span>Chumbitadev</span></p>
                 </div>
             </footer>
+
+            <!--==================== CERTIFICATION MODAL ====================-->
+            <div class="cert-modal" id="cert-modal" role="dialog" aria-modal="true" aria-labelledby="cert-modal-title" hidden>
+                <div class="cert-modal-backdrop" data-cert-close></div>
+
+                <div class="cert-modal-dialog">
+                    <div class="cert-modal-header">
+                        <span class="cert-modal-counter" id="cert-modal-counter"></span>
+
+                        <button type="button" class="cert-modal-close" id="cert-modal-close" aria-label="Cerrar certificado">
+                            <i class="ri-close-line" aria-hidden="true"></i>
+                        </button>
+                    </div>
+
+                    <div class="cert-modal-media">
+                        <img id="cert-modal-img" src="" alt="">
+                    </div>
+
+                    <div class="cert-modal-footer">
+                        <div class="cert-modal-info">
+                            <span class="cert-modal-area" id="cert-modal-area"></span>
+                            <h3 class="cert-modal-title" id="cert-modal-title"></h3>
+                            <p class="cert-modal-meta">
+                                <span id="cert-modal-institution"></span>
+                                <span aria-hidden="true"> · </span>
+                                <span id="cert-modal-date"></span>
+                            </p>
+                        </div>
+
+                        <div class="cert-modal-actions">
+                            <a href="#" id="cert-modal-full" class="cert-modal-full" target="_blank" rel="noopener noreferrer">
+                                Abrir imagen completa <i class="ri-external-link-line" aria-hidden="true"></i>
+                            </a>
+
+                            <div class="cert-modal-nav">
+                                <button type="button" class="cert-modal-nav-btn" id="cert-modal-prev" aria-label="Certificado anterior">
+                                    <i class="ri-arrow-left-s-line" aria-hidden="true"></i>
+                                </button>
+                                <button type="button" class="cert-modal-nav-btn" id="cert-modal-next" aria-label="Certificado siguiente">
+                                    <i class="ri-arrow-right-s-line" aria-hidden="true"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
 
             <!--==================== GSAP ====================-->
             <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" defer></script>
